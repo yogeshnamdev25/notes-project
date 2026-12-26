@@ -3,6 +3,7 @@ const connectToDB = require('./src/db/db')
 const noteModel = require('./src/models/note.model')
 const dotenv = require('dotenv').config();
 
+
 const app = express()
 app.use(express.json())
 
